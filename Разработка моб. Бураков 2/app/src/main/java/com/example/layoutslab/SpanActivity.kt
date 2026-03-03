@@ -1,0 +1,12 @@
+package com.example.layoutslab
+
+import android.os.Bundle
+import androidx.appcompat.app.AppCompatActivity
+
+class SpanActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_span)
+        title = "Задание 5 — Span"
+    }
+}
